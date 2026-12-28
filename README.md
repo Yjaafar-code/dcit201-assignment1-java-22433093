@@ -103,6 +103,10 @@ The `Schedulable` interface defines the scheduling behaviour.
 - Notification cost calculation.
 - Scheduling valid notifications.
 
+Abstract Class Instantiation Test
+
+The Notification class is abstract, so attempting to create an object directly using new Notification(...) produces a compilation error. This demonstrates that abstract classes cannot be instantiated directly. Objects must be created from concrete subclasses.
+
 **Why is Notification abstract?**
 
 The `Notification` class provides common features for all notification types but should not be instantiated directly. Each notification type provides its own implementation of the abstract methods.
